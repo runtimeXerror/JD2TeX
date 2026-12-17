@@ -1,0 +1,17 @@
+/private/
+*.pdf
+*.doc
+*.docx
+*.tex
+!skills/jd2tex/assets/resume.tex
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.zip
+
+# Local workspace settings
+/.*/
+!/.github/
+/AGENTS.md
+/skills/*/agents/

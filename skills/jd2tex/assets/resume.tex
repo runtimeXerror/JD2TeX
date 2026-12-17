@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=1.4em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\urlstyle{same}
+\begin{document}
+{\LARGE\bfseries Mira Sen}\par
+Pune, India \enspace\textbar\enspace
+\href{mailto:mira@example.com}{\nolinkurl{mira@example.com}}
+
+\section*{Education}
+\textbf{Example College}, Pune \hfill Expected May 2027\par
+Bachelor of Science in Statistics
+
+\section*{Skills}
+\textbf{Data analysis} \enspace SQL, Excel, pivot tables\par
+\textbf{Programming} \enspace Python, Java
+
+\section*{Projects}
+\textbf{Inventory Dashboard} \enspace SQL, Excel
+\begin{itemize}
+  \item Joined order and product records in SQL to calculate weekly sales by category.
+  \item Built Excel pivot tables to flag products below their reorder levels.
+\end{itemize}
+\textbf{Room Booking API} \enspace Java
+\begin{itemize}
+  \item Implemented reservation checks to reject overlapping bookings for the same room.
+\end{itemize}
+
+\section*{Leadership}
+\textbf{Volunteer Coordinator}, Campus Book Drive \hfill March 2026
+\begin{itemize}
+  \item Scheduled 12 volunteers across collection desks and reconciled donation logs.
+\end{itemize}
+\end{document}

@@ -1,64 +1,42 @@
 # JD2TeX
 
-JD2TeX turns a master resume and a job description into a one-page A4 resume for Overleaf. It puts the most relevant projects and skills first while keeping job titles, dates and results accurate.
+Turn your resume and a job description into a **one-page A4 resume** for [Overleaf](https://www.overleaf.com/). JD2TeX highlights the skills, projects and experience that best match the role, using only facts you provide.
 
-## Quick start
+## 1. Open the project
+
+On GitHub, choose **Code > Download ZIP** and extract the folder. If you use Git, run these commands instead.
 
 ```sh
 git clone https://github.com/runtimeXerror/JD2TeX.git
 cd JD2TeX
 ```
 
-1. Open the project in an assistant that can read local files and follow skill instructions. Attach your resume or put your full profile in `private/master.md`. Create the private directory if needed. Keep a complete list of projects here so each new application has the same starting point.
-2. Paste the following prompt and the actual job description.
+Open the folder containing this README in a coding assistant that can read project files.
+
+## 2. Add your resume
+
+- **One application** — Attach your resume to the chat.
+- **Multiple applications** — Create a folder named `private` next to this README. Inside it, create `master.md` and paste your full resume, including all projects and links. Git ignores this folder by default.
+
+## 3. Paste the job description
+
+Copy this prompt into the chat. Replace the last line with the full job posting.
 
 ```text
-Read skills/jd2tex/SKILL.md and follow it using my attached resume
-or private/master.md. Return only the complete one-page LaTeX for this opening.
+Follow skills/jd2tex/SKILL.md using my attached resume or private/master.md.
+Tailor my resume to this role and fit it on one full A4 page.
+Return only the complete LaTeX code for Overleaf.
 
-Job description
-[paste the posting here]
+[Paste the job description here]
 ```
 
-3. Copy the code inside the response into a blank Overleaf project's main.tex. Compile with pdfLaTeX unless the source specifies a different compiler. Review dates, contact links and page breaks. Copy the PDF text into a plain text editor to check reading order.
+## 4. Download your PDF
 
-For repeated use in other projects, copy the entire `skills/jd2tex` folder into your user skills directory (`~/.agents/skills/`). Start a new session in a compatible assistant and invoke `$jd2tex` with your master and a fresh posting. The skill doesn't store your resume between chats.
+1. In Overleaf, select **New Project > Blank Project**.
+2. Replace everything in `main.tex` with the generated code. Leave out the Markdown backticks.
+3. Click **Recompile**. Check that the PDF fits on one page and verify your dates, links and contact details.
+4. Click **Download PDF**.
 
-## Starting without a resume
+**Applying to another role?** If you saved `private/master.md`, repeat steps 3 and 4 with the new posting.
 
-Use this optional outline in private/master.md. Skip fields that do not apply.
-
-```text
-Name and contact
-City, email, phone, relevant portfolio links
-Education and credentials
-Degree, institution, dates, graduation status, grade with scale
-Experience and volunteering
-Employer, title, dates, responsibilities, contributions, verified results
-Projects or work samples
-Name, purpose, personal contribution, tools, outcomes, link
-Skills
-Tools, methods, languages, proficiency if known
-Other evidence
-Awards, publications, leadership, certifications
-Preferences
-Language, sections to preserve
-```
-
-## Try three roles with the fictional sample
-
-Use [the sample resume](skills/jd2tex/assets/resume.tex) as the candidate input in three separate runs.
-
-| Opening | Expected emphasis |
-| --- | --- |
-| Reporting intern working with SQL, Excel and Tableau | Inventory dashboard first, SQL and Excel prominent. Leave Tableau out. |
-| Backend intern building Java booking services | Room booking API first, Java prominent. Keep the candidate's actual degree. |
-| Event assistant coordinating volunteers | Highlight scheduling and donation records. Preserve the count of 12 volunteers. |
-
-The single-column layout is designed for text extraction. ATS behavior varies by employer. No ranking or interview outcome is guaranteed.
-
-## Sharing safely
-
-Keep candidate files and postings in `private/`. Git ignores that directory, but ignored files remain readable locally. Review staged files before publishing. Use fictional data in contributions.
-
-Released under the [MIT License](LICENSE).
+[Sample LaTeX](skills/jd2tex/assets/resume.tex) · [Skill instructions](skills/jd2tex/SKILL.md) · [MIT License](LICENSE)
